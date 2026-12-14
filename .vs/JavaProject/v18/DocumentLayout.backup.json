@@ -1,0 +1,752 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Documents\\JavaProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\UserService.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\service\\UserService.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\MonthlyReportIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\integration\\MonthlyReportIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\WalletApiIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\integration\\WalletApiIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\CategoryApiIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\integration\\CategoryApiIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\UserApiIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\integration\\UserApiIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\WalletConcurrencyIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\integration\\WalletConcurrencyIntegrationTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\WalletOperationServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\service\\WalletOperationServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\WalletServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\service\\WalletServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\CategoryServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\service\\CategoryServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\UserServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\test\\java\\com\\wallet\\service\\UserServiceTest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\CategoryService.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\service\\CategoryService.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\WalletService.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\service\\WalletService.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\WalletOperationService.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\service\\WalletOperationService.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\ReportController.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\controller\\ReportController.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\WalletController.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\controller\\WalletController.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\CategoryController.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\controller\\CategoryController.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\UserController.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\controller\\UserController.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\ReportService.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\service\\ReportService.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\TransactionRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\repository\\TransactionRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\WalletRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\repository\\WalletRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\CategoryRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\repository\\CategoryRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\UserRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\repository\\UserRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\WalletClosureException.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\exception\\WalletClosureException.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\CategoryInUseException.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\exception\\CategoryInUseException.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\UserHasWalletsException.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\exception\\UserHasWalletsException.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\WalletMapper.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\mapper\\WalletMapper.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\CategoryMapper.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\mapper\\CategoryMapper.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\UserMapper.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\mapper\\UserMapper.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\MonthlyReportResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\response\\MonthlyReportResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\CategorySummaryResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\response\\CategorySummaryResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\WalletResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\response\\WalletResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\CategoryResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\response\\CategoryResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\UserResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\response\\UserResponse.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletOperationRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\request\\WalletOperationRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletStatusUpdateRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\request\\WalletStatusUpdateRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletCreateRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\request\\WalletCreateRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\CategoryRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\request\\CategoryRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\UserRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\wallet\\dto\\request\\UserRequest.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Asus\\Documents\\JavaProject\\pom.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:pom.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\UserService.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\service\\UserService.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\UserService.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\service\\UserService.java",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwIIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:17:20.607Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MonthlyReportIntegrationTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\MonthlyReportIntegrationTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\integration\\MonthlyReportIntegrationTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\MonthlyReportIntegrationTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\integration\\MonthlyReportIntegrationTest.java",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAUwKUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:04:13.829Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WalletApiIntegrationTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\WalletApiIntegrationTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\integration\\WalletApiIntegrationTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\WalletApiIntegrationTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\integration\\WalletApiIntegrationTest.java",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAwwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:04:02.189Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryApiIntegrationTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\CategoryApiIntegrationTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\integration\\CategoryApiIntegrationTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\CategoryApiIntegrationTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\integration\\CategoryApiIntegrationTest.java",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:03:50.618Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserApiIntegrationTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\UserApiIntegrationTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\integration\\UserApiIntegrationTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\UserApiIntegrationTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\integration\\UserApiIntegrationTest.java",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:03:38.606Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WalletConcurrencyIntegrationTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\WalletConcurrencyIntegrationTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\integration\\WalletConcurrencyIntegrationTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\integration\\WalletConcurrencyIntegrationTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\integration\\WalletConcurrencyIntegrationTest.java",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAwwMkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:01:39.291Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WalletOperationServiceTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\WalletOperationServiceTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\service\\WalletOperationServiceTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\WalletOperationServiceTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\service\\WalletOperationServiceTest.java",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAwwMkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:01:19.508Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WalletServiceTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\WalletServiceTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\service\\WalletServiceTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\WalletServiceTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\service\\WalletServiceTest.java",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAwwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:01:01.655Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoryServiceTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\CategoryServiceTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\service\\CategoryServiceTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\CategoryServiceTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\service\\CategoryServiceTest.java",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAwwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:00:49.712Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserServiceTest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\UserServiceTest.java",
+              "RelativeDocumentMoniker": "src\\test\\java\\com\\wallet\\service\\UserServiceTest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\test\\java\\com\\wallet\\service\\UserServiceTest.java",
+              "RelativeToolTip": "src\\test\\java\\com\\wallet\\service\\UserServiceTest.java",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T13:00:36.447Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WalletOperationService.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\WalletOperationService.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\service\\WalletOperationService.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\WalletOperationService.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\service\\WalletOperationService.java",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAmwJ0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:17:55.881Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WalletService.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\WalletService.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\service\\WalletService.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\WalletService.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\service\\WalletService.java",
+              "ViewState": "AgIAACMAAAAAAAAAAAAmwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:17:45.223Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryService.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\CategoryService.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\service\\CategoryService.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\CategoryService.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\service\\CategoryService.java",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:17:33.691Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReportController.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\ReportController.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\controller\\ReportController.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\ReportController.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\controller\\ReportController.java",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:20:02.899Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WalletController.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\WalletController.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\controller\\WalletController.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\WalletController.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\controller\\WalletController.java",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAwwJgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:19:49.635Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoryController.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\CategoryController.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\controller\\CategoryController.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\CategoryController.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\controller\\CategoryController.java",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAwwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:19:37.44Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserController.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\UserController.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\controller\\UserController.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\controller\\UserController.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\controller\\UserController.java",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:19:25.361Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReportService.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\ReportService.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\service\\ReportService.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\service\\ReportService.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\service\\ReportService.java",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:18:09.547Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TransactionRepository.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\TransactionRepository.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\repository\\TransactionRepository.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\TransactionRepository.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\repository\\TransactionRepository.java",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:07:53.176Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "WalletRepository.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\WalletRepository.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\repository\\WalletRepository.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\WalletRepository.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\repository\\WalletRepository.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:07:45.327Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoryRepository.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\CategoryRepository.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\repository\\CategoryRepository.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\CategoryRepository.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\repository\\CategoryRepository.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:07:35.706Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserRepository.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\UserRepository.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\repository\\UserRepository.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\repository\\UserRepository.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\repository\\UserRepository.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:07:18.845Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "WalletClosureException.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\WalletClosureException.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\exception\\WalletClosureException.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\WalletClosureException.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\exception\\WalletClosureException.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:06:36.722Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryInUseException.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\CategoryInUseException.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\exception\\CategoryInUseException.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\CategoryInUseException.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\exception\\CategoryInUseException.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:06:26.491Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserHasWalletsException.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\UserHasWalletsException.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\exception\\UserHasWalletsException.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\exception\\UserHasWalletsException.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\exception\\UserHasWalletsException.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:06:17.523Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "WalletMapper.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\WalletMapper.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\mapper\\WalletMapper.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\WalletMapper.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\mapper\\WalletMapper.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:05:50.822Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CategoryMapper.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\CategoryMapper.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\mapper\\CategoryMapper.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\CategoryMapper.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\mapper\\CategoryMapper.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:05:40.151Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserMapper.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\UserMapper.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\mapper\\UserMapper.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\mapper\\UserMapper.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\mapper\\UserMapper.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:05:29.196Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MonthlyReportResponse.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\MonthlyReportResponse.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\response\\MonthlyReportResponse.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\MonthlyReportResponse.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\response\\MonthlyReportResponse.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:04:54.167Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CategorySummaryResponse.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\CategorySummaryResponse.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\response\\CategorySummaryResponse.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\CategorySummaryResponse.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\response\\CategorySummaryResponse.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:04:43.713Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WalletResponse.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\WalletResponse.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\response\\WalletResponse.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\WalletResponse.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\response\\WalletResponse.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:04:32.87Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategoryResponse.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\CategoryResponse.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\response\\CategoryResponse.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\CategoryResponse.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\response\\CategoryResponse.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:04:23.336Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserResponse.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\UserResponse.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\response\\UserResponse.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\response\\UserResponse.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\response\\UserResponse.java",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:03:52.953Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WalletOperationRequest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletOperationRequest.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\request\\WalletOperationRequest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletOperationRequest.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\request\\WalletOperationRequest.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:03:33.383Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "WalletStatusUpdateRequest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletStatusUpdateRequest.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\request\\WalletStatusUpdateRequest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletStatusUpdateRequest.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\request\\WalletStatusUpdateRequest.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:03:20.199Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WalletCreateRequest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletCreateRequest.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\request\\WalletCreateRequest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\WalletCreateRequest.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\request\\WalletCreateRequest.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:02:58.103Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CategoryRequest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\CategoryRequest.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\request\\CategoryRequest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\CategoryRequest.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\request\\CategoryRequest.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:02:43.196Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UserRequest.java",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\UserRequest.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\wallet\\dto\\request\\UserRequest.java",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\src\\main\\java\\com\\wallet\\dto\\request\\UserRequest.java",
+              "RelativeToolTip": "src\\main\\java\\com\\wallet\\dto\\request\\UserRequest.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2026-12-14T12:02:25.304Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "pom.xml",
+              "DocumentMoniker": "C:\\Users\\Asus\\Documents\\JavaProject\\pom.xml",
+              "RelativeDocumentMoniker": "pom.xml",
+              "ToolTip": "C:\\Users\\Asus\\Documents\\JavaProject\\pom.xml",
+              "RelativeToolTip": "pom.xml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAJIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-14T11:47:38.726Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
