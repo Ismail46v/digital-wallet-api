@@ -125,33 +125,46 @@ curl -X POST http://localhost:8080/api/v1/transfers \
 | `TagApiIntegrationTest`, `TransferApiIntegrationTest` | HTTP status codes 201/200/204/400/404/409/422 and the error body |
 | `ApplicationSmokeIntegrationTest` | Flyway, schema validation, effective config, OpenAPI |
 
-## For Erdzhan: what is ready and where to plug in
+## API: Erdzhan's module (implemented)
 
-Ready in the shared foundation (Phase 0):
-
-| What | Where |
+| Method & path | Result |
 |---|---|
-| Entities and enums | `com.wallet.entity.*` |
-| Repositories (`UserRepository`, `CategoryRepository` are empty, so add your query methods) | `com.wallet.repository.*` |
-| Wallet row lock for deposit/withdraw | `WalletRepository.findByIdForUpdate(id)` |
-| Transaction DTO + mapper (null-safe currency for DEPOSIT/WITHDRAWAL) | `TransactionResponse`, `TransactionMapper` |
-| Paginated response wrapper | `PageResponse.from(page)` |
-| Exceptions (`ResourceNotFoundException`, `InsufficientFundsException`, `WalletNotActiveException`, `DuplicateResourceException`, ...) | `com.wallet.exception.*` |
-| Global error handling | `GlobalExceptionHandler`. **Extend this class; do not add a second `@RestControllerAdvice`** |
-| Integration test base (PostgreSQL container, MockMvc, cleanup, fixtures) | `src/test/java/com/wallet/support/AbstractIntegrationTest.java` |
+| `POST /api/v1/users` | 201 + `Location`. Email normalized (`trim().toLowerCase(Locale.ROOT)`), unique (409) / 400 / 409 |
+| `GET /api/v1/users` | 200 paginated `PageResponse<UserResponse>` (default `createdAt,desc`) |
+| `GET /api/v1/users/{id}` | 200 / 404 |
+| `PUT /api/v1/users/{id}` | 200 / 400 / 404 / 409 |
+| `DELETE /api/v1/users/{id}` | 204 / 404 / 409 (`UserHasWalletsException` if user owns wallets) |
+| `POST /api/v1/categories` | 201 + `Location`. Name trimmed, case-insensitive uniqueness check (409) / 400 / 409 |
+| `GET /api/v1/categories` | 200 list sorted by name, optional `?type=INCOME\|EXPENSE\|TRANSFER` |
+| `GET /api/v1/categories/{id}` | 200 / 404 |
+| `PUT /api/v1/categories/{id}` | 200 / 400 / 404 / 409 |
+| `DELETE /api/v1/categories/{id}` | 204 / 404 / 409 (`CategoryInUseException` if referenced by transactions) |
+| `POST /api/v1/wallets` | 201 + `Location`. Creates `ACTIVE` wallet with `0.0000` balance / 400 / 404 |
+| `GET /api/v1/wallets/{id}` | 200 / 404 |
+| `GET /api/v1/users/{userId}/wallets` | 200 list of user's wallets / 404 |
+| `PATCH /api/v1/wallets/{id}/status` | 200 / 400 / 404 / 409 (`CLOSED` cannot reopen; closing requires zero balance) |
+| `POST /api/v1/wallets/{walletId}/deposit` (header `Idempotency-Key`) | 201 / 400 / 404 / 409 (`sourceWallet = null`, `targetWallet = wallet`) |
+| `POST /api/v1/wallets/{walletId}/withdraw` (header `Idempotency-Key`) | 201 / 400 / 404 / 409 / 422 (`sourceWallet = wallet`, `targetWallet = null`) |
+| `GET /api/v1/users/{userId}/reports/monthly?year=2026&month=11` | 200 `MonthlyReportResponse` aggregated by currency, type and category / 400 / 404 |
 
-Still to be implemented by Erdzhan (on his own branch):
-- `UserController` / `UserService`
-- `WalletController` / `WalletService`
-- `CategoryController` / `CategoryService`
-- Deposit / Withdraw: use `findByIdForUpdate`. Insert a `Transaction` with only `targetWallet` (DEPOSIT) or only
-  `sourceWallet` (WITHDRAWAL); the DB enforces this with `chk_transactions_wallets_by_type`.
-- Monthly analytics report by category
-- Tests for all of the above
+### Deposits, withdrawals and monthly report
+Everything runs in `@Transactional` service methods (`WalletOperationService`, `ReportService`):
+1. `Idempotency-Key` check before locking; concurrent duplicates are mapped to `DuplicateIdempotencyKeyException` (409).
+2. Wallet row is locked with `findByIdForUpdate(walletId)` before reading balance or status.
+3. Status check (`ACTIVE` required -> 409) and balance check on withdrawals (422); `DEPOSIT` sets `sourceWallet = null`, `WITHDRAWAL` sets `targetWallet = null`.
+4. Optional `categoryId` and `tagIds` are validated (404 when missing).
+5. Monthly report computes UTC `[from, to)` via `YearMonth.of(year, month)` and aggregates `COMPLETED` transactions with a JPQL DTO projection grouped by category, type and currency.
 
-To avoid merge conflicts:
-- `GET /api/v1/wallets/{walletId}/transactions` is already mapped in `TransactionHistoryController`. Do not map it
-  again in `WalletController`; every other `/api/v1/wallets/**` route is free.
-- Tag endpoints under `/api/v1/transactions/{id}/tags/**` live in `TransactionTagController`. Put deposit and
-  withdraw in your own controller.
-- Add new exceptions as `ApiException` subclasses and new handlers to the existing `GlobalExceptionHandler`.
+### Tests
+| Test | What it proves |
+|---|---|
+| `UserServiceTest` (Mockito) | CRUD, email normalization, duplicate email (409), delete user with wallets (409) |
+| `CategoryServiceTest` (Mockito) | CRUD, type filter, duplicate name (409), delete category in use (409) |
+| `WalletServiceTest` (Mockito) | Wallet creation, status transitions, non-zero balance close guard (409), reopening `CLOSED` (409) |
+| `WalletOperationServiceTest` (Mockito) | Deposit/withdrawal happy paths, `FROZEN` guard (409), insufficient funds (422), idempotency & missing relations (404) |
+| `WalletConcurrencyIntegrationTest` | 5× concurrent withdrawals (double-spend guard), 5× same idempotency key, concurrent close vs. deposit |
+| `UserApiIntegrationTest`, `CategoryApiIntegrationTest`, `WalletApiIntegrationTest` | HTTP status codes 201/200/204/400/404/409/422, `Location` headers, idempotency and error bodies |
+| `MonthlyReportIntegrationTest` | UTC month filtering, currency separation, transaction types, category grouping and 400/404 responses |
+````[cite: 22]
+
+Копираш го с бутона **Copy**, поставяш го в `README.md`, запазваш и го качваш.
