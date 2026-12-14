@@ -1,5 +1,6 @@
 package com.wallet.repository;
 
+import com.wallet.dto.response.CategorySummaryResponse;
 import com.wallet.entity.Transaction;
 import com.wallet.entity.TransactionType;
 import org.springframework.data.domain.Page;
@@ -16,6 +17,8 @@ import java.util.Optional;
 public interface TransactionRepository extends JpaRepository<Transaction, Long> {
 
     boolean existsByIdempotencyKey(String idempotencyKey);
+
+    boolean existsByCategoryId(Long categoryId);
 
     /**
      * History step 1 of 2: only the ids of one page, with filters, sorting and LIMIT/OFFSET done by the database.
@@ -82,4 +85,32 @@ public interface TransactionRepository extends JpaRepository<Transaction, Long> 
             WHERE t.id = :id
             """)
     Optional<Transaction> findWithDetailsById(@Param("id") Long id);
+
+    /**
+     * Monthly analytical report for a user: aggregates COMPLETED transactions within {@code [from, to)}
+     * grouped by category, transaction type and resolved wallet currency.
+     */
+    @Query("""
+            SELECT new com.wallet.dto.response.CategorySummaryResponse(
+                c.id,
+                c.name,
+                t.type,
+                COALESCE(sw.currency, tw.currency),
+                SUM(t.amount),
+                COUNT(t.id)
+            )
+            FROM Transaction t
+            LEFT JOIN t.category c
+            LEFT JOIN t.sourceWallet sw
+            LEFT JOIN t.targetWallet tw
+            WHERE t.status = com.wallet.entity.TransactionStatus.COMPLETED
+              AND t.createdAt >= :from
+              AND t.createdAt < :to
+              AND (sw.user.id = :userId OR tw.user.id = :userId)
+            GROUP BY c.id, c.name, t.type, COALESCE(sw.currency, tw.currency)
+            ORDER BY COALESCE(sw.currency, tw.currency) ASC, t.type ASC, SUM(t.amount) DESC
+            """)
+    List<CategorySummaryResponse> findMonthlyCategorySummary(@Param("userId") Long userId,
+                                                             @Param("from") Instant from,
+                                                             @Param("to") Instant to);
 }
