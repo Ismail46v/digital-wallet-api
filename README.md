@@ -166,5 +166,3 @@ Everything runs in `@Transactional` service methods (`WalletOperationService`, `
 | `UserApiIntegrationTest`, `CategoryApiIntegrationTest`, `WalletApiIntegrationTest` | HTTP status codes 201/200/204/400/404/409/422, `Location` headers, idempotency and error bodies |
 | `MonthlyReportIntegrationTest` | UTC month filtering, currency separation, transaction types, category grouping and 400/404 responses |
 ````[cite: 22]
-
-Копираш го с бутона **Copy**, поставяш го в `README.md`, запазваш и го качваш.
