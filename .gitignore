@@ -23,6 +23,9 @@ out/
 # --- VS Code ---
 .vscode/
 
+# --- Visual Studio ---
+.vs/
+
 # --- Eclipse / STS ---
 .classpath
 .project
