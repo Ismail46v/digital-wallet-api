@@ -247,7 +247,7 @@ class TransferServiceTest {
     void translatesConcurrentIdempotencyKeyRaceIntoDuplicateKeyException() {
         givenLocked(wallet(1L, Currency.EUR, "100.0000"), wallet(2L, Currency.EUR, "0.0000"));
         when(transactionRepository.saveAndFlush(any(Transaction.class)))
-                .thenThrow(uniqueViolation(TransferService.IDEMPOTENCY_KEY_CONSTRAINT));
+                .thenThrow(uniqueViolation(TransactionSupport.IDEMPOTENCY_KEY_CONSTRAINT));
 
         assertThatThrownBy(() -> transferService.transfer(request(1L, 2L, "10"), KEY))
                 .isInstanceOf(DuplicateIdempotencyKeyException.class)

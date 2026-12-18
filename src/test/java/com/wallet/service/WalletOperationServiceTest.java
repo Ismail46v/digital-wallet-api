@@ -162,7 +162,7 @@ class WalletOperationServiceTest {
         ConstraintViolationException hibernateCve = new ConstraintViolationException(
                 "duplicate key",
                 new SQLException("duplicate key", "23505"),
-                WalletOperationService.IDEMPOTENCY_KEY_CONSTRAINT);
+                TransactionSupport.IDEMPOTENCY_KEY_CONSTRAINT);
         when(transactionRepository.saveAndFlush(any(Transaction.class)))
                 .thenThrow(new DataIntegrityViolationException("constraint", hibernateCve));
 
@@ -184,7 +184,9 @@ class WalletOperationServiceTest {
                 .isInstanceOf(ResourceNotFoundException.class);
 
         when(transactionRepository.existsByIdempotencyKey("tag-miss")).thenReturn(false);
-        when(tagRepository.findAllById(Set.of(1L, 2L))).thenReturn(List.of(new Tag("one")));
+        Tag one = new Tag("one");
+        one.setId(1L);
+        when(tagRepository.findAllById(Set.of(1L, 2L))).thenReturn(List.of(one));
 
         WalletOperationRequest missingTag = new WalletOperationRequest(new BigDecimal("10.0000"), null, Set.of(1L, 2L), null);
         assertThatThrownBy(() -> walletOperationService.deposit(1L, missingTag, "tag-miss"))

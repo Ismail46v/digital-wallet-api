@@ -10,136 +10,83 @@ import com.wallet.exception.UserHasWalletsException;
 import com.wallet.mapper.UserMapper;
 import com.wallet.repository.UserRepository;
 import com.wallet.repository.WalletRepository;
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.extension.ExtendWith;
-import org.mapstruct.factory.Mappers;
-import org.mockito.InjectMocks;
-import org.mockito.Mock;
-import org.mockito.Spy;
-import org.mockito.junit.jupiter.MockitoExtension;
+import lombok.RequiredArgsConstructor;
 import org.springframework.dao.DataIntegrityViolationException;
-import org.springframework.data.domain.PageImpl;
-import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
-import java.time.Instant;
-import java.util.List;
-import java.util.Optional;
+import java.util.Locale;
 
-import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.Assertions.assertThatThrownBy;
-import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.Mockito.never;
-import static org.mockito.Mockito.verify;
-import static org.mockito.Mockito.when;
+@Service
+@RequiredArgsConstructor
+@Transactional(readOnly = true)
+public class UserService {
 
-@ExtendWith(MockitoExtension.class)
-class UserServiceTest {
+    private final UserRepository userRepository;
+    private final WalletRepository walletRepository;
+    private final UserMapper userMapper;
 
-    @Mock
-    private UserRepository userRepository;
-
-    @Mock
-    private WalletRepository walletRepository;
-
-    @Spy
-    private UserMapper userMapper = Mappers.getMapper(UserMapper.class);
-
-    @InjectMocks
-    private UserService userService;
-
-    @Test
-    void createNormalizesEmailAndSavesUser() {
-        UserRequest request = new UserRequest("  Erdjan Ivanov  ", "  ERDJAN@Example.COM ");
-        when(userRepository.existsByEmail("erdjan@example.com")).thenReturn(false);
-        when(userRepository.saveAndFlush(any(User.class))).thenAnswer(invocation -> {
-            User saved = invocation.getArgument(0);
-            saved.setId(1L);
-            saved.setCreatedAt(Instant.parse("2026-11-10T10:00:00Z"));
-            return saved;
-        });
-
-        UserResponse response = userService.create(request);
-
-        assertThat(response.id()).isEqualTo(1L);
-        assertThat(response.fullName()).isEqualTo("Erdjan Ivanov");
-        assertThat(response.email()).isEqualTo("erdjan@example.com");
+    @Transactional
+    public UserResponse create(UserRequest request) {
+        String email = normalizeEmail(request.email());
+        if (userRepository.existsByEmail(email)) {
+            throw duplicate(email, null);
+        }
+        User user = new User(request.fullName().trim(), email);
+        return userMapper.toResponse(saveAndFlush(user));
     }
 
-    @Test
-    void createThrowsDuplicateResourceWhenEmailExists() {
-        when(userRepository.existsByEmail("erdjan@example.com")).thenReturn(true);
-
-        assertThatThrownBy(() -> userService.create(new UserRequest("Erdjan", "ERDJAN@example.com")))
-                .isInstanceOf(DuplicateResourceException.class);
-
-        verify(userRepository, never()).saveAndFlush(any());
+    public PageResponse<UserResponse> findAll(Pageable pageable) {
+        return PageResponse.from(userRepository.findAll(pageable).map(userMapper::toResponse));
     }
 
-    @Test
-    void createThrowsDuplicateResourceOnConcurrentUniqueViolation() {
-        when(userRepository.existsByEmail("erdjan@example.com")).thenReturn(false);
-        when(userRepository.saveAndFlush(any(User.class)))
-                .thenThrow(new DataIntegrityViolationException("uq_users_email"));
-
-        assertThatThrownBy(() -> userService.create(new UserRequest("Erdjan", "erdjan@example.com")))
-                .isInstanceOf(DuplicateResourceException.class);
+    public UserResponse findById(Long id) {
+        return userMapper.toResponse(getUser(id));
     }
 
-    @Test
-    void findAllReturnsPagedUsers() {
-        User user = new User("Erdjan", "erdjan@example.com");
-        user.setId(5L);
-        PageRequest pageable = PageRequest.of(0, 10);
-        when(userRepository.findAll(pageable)).thenReturn(new PageImpl<>(List.of(user), pageable, 1));
-
-        PageResponse<UserResponse> page = userService.findAll(pageable);
-
-        assertThat(page.totalElements()).isEqualTo(1);
-        assertThat(page.content()).hasSize(1);
-        assertThat(page.content().getFirst().email()).isEqualTo("erdjan@example.com");
+    @Transactional
+    public UserResponse update(Long id, UserRequest request) {
+        User user = getUser(id);
+        String email = normalizeEmail(request.email());
+        if (userRepository.existsByEmailAndIdNot(email, id)) {
+            throw duplicate(email, null);
+        }
+        user.setFullName(request.fullName().trim());
+        user.setEmail(email);
+        return userMapper.toResponse(saveAndFlush(user));
     }
 
-    @Test
-    void findByIdThrowsResourceNotFoundWhenMissing() {
-        when(userRepository.findById(99L)).thenReturn(Optional.empty());
-
-        assertThatThrownBy(() -> userService.findById(99L))
-                .isInstanceOf(ResourceNotFoundException.class);
+    /** A user who still owns wallets cannot be deleted (409), so no wallet is ever left without an owner. */
+    @Transactional
+    public void delete(Long id) {
+        User user = getUser(id);
+        if (walletRepository.existsByUserId(id)) {
+            throw new UserHasWalletsException(id);
+        }
+        userRepository.delete(user);
     }
 
-    @Test
-    void updateThrowsDuplicateResourceWhenEmailBelongsToAnotherUser() {
-        User existing = new User("Erdjan", "erdjan@example.com");
-        existing.setId(1L);
-        when(userRepository.findById(1L)).thenReturn(Optional.of(existing));
-        when(userRepository.existsByEmailAndIdNot("taken@example.com", 1L)).thenReturn(true);
-
-        assertThatThrownBy(() -> userService.update(1L, new UserRequest("Erdjan", "TAKEN@example.com")))
-                .isInstanceOf(DuplicateResourceException.class);
+    static String normalizeEmail(String rawEmail) {
+        return rawEmail.trim().toLowerCase(Locale.ROOT);
     }
 
-    @Test
-    void deleteRemovesUserWhenNoWalletsExist() {
-        User existing = new User("Erdjan", "erdjan@example.com");
-        existing.setId(1L);
-        when(userRepository.findById(1L)).thenReturn(Optional.of(existing));
-        when(walletRepository.existsByUserId(1L)).thenReturn(false);
-
-        userService.delete(1L);
-
-        verify(userRepository).delete(existing);
+    private User getUser(Long id) {
+        return userRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("User", id));
     }
 
-    @Test
-    void deleteThrowsUserHasWalletsExceptionWhenUserOwnsWallets() {
-        User existing = new User("Erdjan", "erdjan@example.com");
-        existing.setId(1L);
-        when(userRepository.findById(1L)).thenReturn(Optional.of(existing));
-        when(walletRepository.existsByUserId(1L)).thenReturn(true);
+    /** The pre-check is not race-free: the UNIQUE constraint on email catches concurrent duplicates. */
+    private User saveAndFlush(User user) {
+        try {
+            return userRepository.saveAndFlush(user);
+        } catch (DataIntegrityViolationException ex) {
+            throw duplicate(user.getEmail(), ex);
+        }
+    }
 
-        assertThatThrownBy(() -> userService.delete(1L))
-                .isInstanceOf(UserHasWalletsException.class);
-
-        verify(userRepository, never()).delete(any());
+    private static DuplicateResourceException duplicate(String email, Throwable cause) {
+        String message = "User with email '%s' already exists".formatted(email);
+        return cause == null ? new DuplicateResourceException(message) : new DuplicateResourceException(message, cause);
     }
 }
