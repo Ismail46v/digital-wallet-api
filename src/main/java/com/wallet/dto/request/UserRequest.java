@@ -14,4 +14,9 @@ public record UserRequest(
         @Email
         @Size(max = 150)
         String email) {
+
+    /** Trims before {@code @Email} runs, so " a@b.bg " is accepted; the service lower-cases it. */
+    public UserRequest {
+        email = email == null ? null : email.trim();
+    }
 }

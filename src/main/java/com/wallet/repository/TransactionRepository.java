@@ -89,6 +89,7 @@ public interface TransactionRepository extends JpaRepository<Transaction, Long> 
     /**
      * Monthly analytical report for a user: aggregates COMPLETED transactions within {@code [from, to)}
      * grouped by category, transaction type and resolved wallet currency.
+     * Types are ordered DEPOSIT, WITHDRAWAL, TRANSFER (the column is a string, so a plain ORDER BY would be alphabetical).
      */
     @Query("""
             SELECT new com.wallet.dto.response.CategorySummaryResponse(
@@ -108,7 +109,13 @@ public interface TransactionRepository extends JpaRepository<Transaction, Long> 
               AND t.createdAt < :to
               AND (sw.user.id = :userId OR tw.user.id = :userId)
             GROUP BY c.id, c.name, t.type, COALESCE(sw.currency, tw.currency)
-            ORDER BY COALESCE(sw.currency, tw.currency) ASC, t.type ASC, SUM(t.amount) DESC
+            ORDER BY COALESCE(sw.currency, tw.currency) ASC,
+                     CASE t.type
+                         WHEN com.wallet.entity.TransactionType.DEPOSIT THEN 0
+                         WHEN com.wallet.entity.TransactionType.WITHDRAWAL THEN 1
+                         ELSE 2
+                     END ASC,
+                     SUM(t.amount) DESC
             """)
     List<CategorySummaryResponse> findMonthlyCategorySummary(@Param("userId") Long userId,
                                                              @Param("from") Instant from,
